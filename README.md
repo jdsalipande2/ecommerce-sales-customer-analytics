@@ -54,12 +54,13 @@ The dataset contains approximately 100,000 orders from 2016 to 2018 and consists
 
 | Tool | Purpose |
 |---|---|
-| Microsoft SQL Server | Data exploration, querying, and analysis |
-| Python | Data cleaning, exploratory data analysis, and statistical analysis |
-| Pandas & NumPy | Data manipulation and processing |
-| Matplotlib | Data visualization |
-| Power BI | Interactive dashboards and business reporting |
+| Python | Data cleaning, exploration, and analysis |
+| Pandas & NumPy | Data manipulation and numerical computations |
+| Matplotlib & Seaborn | Data visualization and statistical analysis |
+| Jupyter Notebook | Documenting analytical workflows |
+| Power BI | Data modeling, DAX, and interactive dashboards |
 | Git & GitHub | Version control and project documentation |
+| VS Code | Development environment |
 
 ## Analytical Scope
 
