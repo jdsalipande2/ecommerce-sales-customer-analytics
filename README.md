@@ -9,7 +9,7 @@ An end-to-end data analytics case study exploring sales performance, customer be
 
 This project focuses on analyzing historical e-commerce transactional data to uncover meaningful business insights and support data-driven decision-making.
 
-Using SQL, Python, and Power BI, the analysis will investigate sales trends, product performance, customer purchasing behavior, payment patterns, and delivery performance.
+Using Python and Power BI, the analysis will investigate sales trends, product performance, customer purchasing behavior, payment patterns, and delivery performance.
 
 The project follows a structured data analytics workflow, from understanding the business problem and preparing raw data to developing interactive dashboards and presenting actionable business recommendations.
 
@@ -97,48 +97,11 @@ The project will focus on five key areas:
 - Customer review scores
 - Relationship between delivery performance and customer satisfaction
 
-## Project Workflow
-
-| Phase | Description | Status |
-|---|---|---|
-| 1 | Business Understanding & Project Setup | 🟡 In Progress |
-| 2 | Data Exploration using SQL Server | ⬜ Not Started |
-| 3 | Data Cleaning using SQL and Python | ⬜ Not Started |
-| 4 | Exploratory Data Analysis | ⬜ Not Started |
-| 5 | Advanced SQL Business Analysis | ⬜ Not Started |
-| 6 | Power BI Dashboard Development | ⬜ Not Started |
-| 7 | Business Insights & Recommendations | ⬜ Not Started |
-| 8 | Final Documentation & GitHub Presentation | ⬜ Not Started |
-
-## Repository Structure
-
-```text
-ecommerce-sales-customer-analytics/
-│
-├── README.md
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── docs/
-│
-├── sql/
-│
-├── notebooks/
-│
-├── dashboard/
-│   └── screenshots/
-│
-└── requirements.txt
-```
-
 ## Key Deliverables
 
 The completed project will include:
 
 - Documented data exploration and cleaning processes.
-- SQL scripts answering business-related questions.
 - Python notebooks for exploratory data analysis.
 - Interactive Power BI dashboards.
 - Documented business insights and recommendations.
